@@ -115,3 +115,32 @@ I learned how to identify parent and child processes, observe temporary processe
 The registry exercise also demonstrated how changing a configuration value can affect application behaviour.
 
 These concepts are relevant to cybersecurity operations because understanding normal process behaviour, system resources, and registry configurations helps when investigating suspicious activities on Windows systems.
+
+
+## Evidence
+
+The following screenshots document the practical exercises performed during this lab.
+
+### 1. Process Tree
+![Process Tree](evidence/process-tree.png)
+
+### 2. Ping Process
+![Ping Process](evidence/ping-process.png)
+
+### 3. VirusTotal Analysis of ConHost
+![ConHost VirusTotal Analysis](evidence/conhost-virustotal.png)
+
+### 4. Thread Analysis
+![Thread Analysis](evidence/thread-analysis.png)
+
+### 5. Handle Analysis
+![Handle Analysis](evidence/handle-analysis.png)
+
+### 6. Registry Value Modification
+![Registry Value Modification](evidence/registry-value-modification.png)
+
+### 7. Registry Value Verification
+![Registry Value Verification](evidence/registry-value-verification.png)
+
+### 8. Process Explorer EULA
+![Process Explorer EULA](evidence/process-explorer-eula.png)
