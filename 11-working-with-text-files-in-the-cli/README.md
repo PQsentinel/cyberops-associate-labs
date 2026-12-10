@@ -66,9 +66,15 @@ Compared user-specific shell configuration with system-wide configuration.
 | `sudo systemctl start nginx` | Start Nginx |
 
 ## Evidence
-- `space.txt` – Text file opened in Xed.
-- `terminal-prompt-colour.png` – Modified Bash prompt colour.
-- `nginx-custom-webpage.png` – Custom Nginx test page.
+
+### 1. Text File in Xed
+![Text File in Xed](evidence/space-file.png)
+
+### 2. Terminal Prompt Colour Customization
+![Terminal Prompt Colour](evidence/terminal-prompt-colour.png)
+
+### 3. Custom Nginx Webpage
+![Custom Nginx Webpage](evidence/nginx-custom-webpage.png)
 
 ## Key Takeaways
 - Linux uses configuration files to control user and system behaviour.
