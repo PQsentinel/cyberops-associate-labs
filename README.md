@@ -26,6 +26,7 @@ Each lab will include its objectives, environment, procedures, technical explana
 The environment and tools used may vary depending on each exercise.
 
 
+
 ## Lab Index
 
 | Lab | Topic | Status |
@@ -37,8 +38,13 @@ The environment and tools used may vary depending on each exercise.
 | 05 | [Becoming a Defender](05-becoming-a-defender/README.md) | Completed |
 | 06 | [Exploring Processes, Threads, Handles, and Windows Registry](06-exploring-processes-threads-handles-and-windows-registry/README.md) | Completed |
 | 07 | [Create User Accounts](07-create-user-accounts/README.md) | Completed |
+| 08 | Using Windows PowerShell | Incomplete |
+| 09 | Windows Task Manager | Incomplete |
+| 10 | Monitor and Manage System Resources in Windows | Incomplete |
+| 11 | [Working with Text Files in the CLI](11-working-with-text-files-in-the-cli/README.md) | Completed |
 
 *Lab status will be updated as each exercise is completed and documented.*
+
 
 
 ## Documentation Approach
