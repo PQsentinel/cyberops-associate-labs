@@ -45,6 +45,7 @@ The environment and tools used may vary depending on each exercise.
 | 12 | [Getting Familiar with the Linux Shell](12-getting-familiar-with-the-linux-shell/README.md) | Completed |
 | 13 | [Linux Servers](13-linux-servers/README.md) | Completed |
 | 14 | [Locating Log Files ](14-locating-log-files/README.md) | Completed |
+| 15 | [Navigating the Linux Filesystem and Permission Settings](15-navigating-linux-filesystem-permissions/README.md) | Completed |
 
 *Lab status will be updated as each exercise is completed and documented.*
 
