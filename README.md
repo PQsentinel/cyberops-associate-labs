@@ -47,6 +47,7 @@ The environment and tools used may vary depending on each exercise.
 | 14 | [Locating Log Files ](14-locating-log-files/README.md) | Completed |
 | 15 | [Navigating the Linux Filesystem and Permission Settings](15-navigating-linux-filesystem-permissions/README.md) | Completed |
 | 16 | [Tracing a Route](16-tracing-a-route/README.md) | Completed |
+| 17 | [Introduction to Wireshark](17-introduction-to-wireshark/README.md) | Completed |
 
 
 *Lab status will be updated as each exercise is completed and documented.*
