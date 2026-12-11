@@ -82,8 +82,15 @@ This demonstrated that when a host communicates with a device on another network
 ## Evidence
 Screenshots demonstrating the two packet captures:
 
-- `icmp-same-lan-capture.png`
-- `icmp-cross-lan-capture.png`
+## Evidence
+
+### 1. Same-LAN ICMP Capture
+
+![Wireshark same-LAN ICMP capture](evidence/icmp-same-lan-capture.png)
+
+### 2. Cross-LAN ICMP Capture
+
+![Wireshark cross-LAN ICMP capture](evidence/icmp-cross-lan-capture.png)
 
 ## Conclusion
 This lab provided practical experience with Mininet and Wireshark. By capturing and analysing ICMP traffic, I observed the differences between same-LAN and cross-LAN communication and understood how MAC addressing, IP addressing, and routing work together during packet delivery.
