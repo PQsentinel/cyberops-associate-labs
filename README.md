@@ -51,6 +51,7 @@ The environment and tools used may vary depending on each exercise.
 | 18 | [Using Wireshark to Examine Ethernet Frames](18-using-wireshark-to-examine-ethernet-frames/README.md) | Completed |
 | 19 | [Using Wireshark to Observe the TCP 3-Way Handshake](19-using-wireshark-to-observe-the-tcp-3-way-handshake/README.md) | Completed |
 | 20 | [Exploring Nmap](20-exploring-nmap/README.md) | Completed |
+| 21 | [Identify Packet Flow](21-identify-packet-flow/README.md) | Completed |
 
 
 *Lab status will be updated as each exercise is completed and documented.*
