@@ -53,6 +53,7 @@ The environment and tools used may vary depending on each exercise.
 | 20 | [Exploring Nmap](20-exploring-nmap/README.md) | Completed |
 | 21 | [Identify Packet Flow](21-identify-packet-flow/README.md) | Completed |
 | 22 | [Social Engineering](22-social-engineering/README.md) | Completed |
+| 23 | [Logging Network Activity](23-logging-network-activity/README.md) | Completed |
 
 
 *Lab status will be updated as each exercise is completed and documented.*
