@@ -52,6 +52,7 @@ The environment and tools used may vary depending on each exercise.
 | 19 | [Using Wireshark to Observe the TCP 3-Way Handshake](19-using-wireshark-to-observe-the-tcp-3-way-handshake/README.md) | Completed |
 | 20 | [Exploring Nmap](20-exploring-nmap/README.md) | Completed |
 | 21 | [Identify Packet Flow](21-identify-packet-flow/README.md) | Completed |
+| 22 | [Social Engineering](22-social-engineering/README.md) | Completed |
 
 
 *Lab status will be updated as each exercise is completed and documented.*
