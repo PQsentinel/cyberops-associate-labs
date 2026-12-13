@@ -130,10 +130,17 @@ The `-r` option reads packets from an existing capture file.
 
 ## Evidence
 
-Screenshots demonstrating the important results of this lab:
+### 1. TCP Three-Way Handshake
 
-- `evidence/tcp-three-way-handshake.png`
-- `evidence/tcpdump-capture-read.png`
+![TCP Three-Way Handshake](evidence/tcp-three-way-handshake.png)
+
+[View TCP Three-Way Handshake Screenshot](evidence/tcp-three-way-handshake.png)
+
+### 2. tcpdump Capture
+
+![tcpdump Capture Read](evidence/tcpdump-capture-read.png)
+
+[View tcpdump Capture Screenshot](evidence/tcpdump-capture-read.png)
 
 ## Conclusion
 
