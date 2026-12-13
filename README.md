@@ -49,6 +49,7 @@ The environment and tools used may vary depending on each exercise.
 | 16 | [Tracing a Route](16-tracing-a-route/README.md) | Completed |
 | 17 | [Introduction to Wireshark](17-introduction-to-wireshark/README.md) | Completed |
 | 18 | [Using Wireshark to Examine Ethernet Frames](18-using-wireshark-to-examine-ethernet-frames/README.md) | Completed |
+| 19 | [Using Wireshark to Observe the TCP 3-Way Handshake](19-using-wireshark-to-observe-the-tcp-3-way-handshake/README.md) | Completed |
 
 
 *Lab status will be updated as each exercise is completed and documented.*
