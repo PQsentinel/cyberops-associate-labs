@@ -55,6 +55,8 @@ The environment and tools used may vary depending on each exercise.
 | 22 | [Social Engineering](22-social-engineering/README.md) | Completed |
 | 23 | [Logging Network Activity](23-logging-network-activity/README.md) | Completed |
 | 24 | [Exploring DNS Traffic](24-exploring-dns-traffic/README.md) | Completed |
+| 25 | Attacking a MySQL Database | Pending |
+| 26 | [Reading Server Logs](26-reading-server-logs/README.md) | Completed |
 
 *Lab status will be updated as each exercise is completed and documented.*
 
